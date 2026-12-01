@@ -15,7 +15,7 @@
  */
 
 plugins {
-    id "me.champeau.jmh" version "0.7.3"
+    id "me.champeau.jmh" version "0.7.4"
 }
 
 configurations {
@@ -24,7 +24,7 @@ configurations {
 
 ext {
     deps = [
-        gocdPluginApi: 'cd.go.plugin:go-plugin-api:26.1.0',
+        gocdPluginApi: 'cd.go.plugin:go-plugin-api:26.2.0',
         lombok       : 'org.projectlombok:lombok:1.18.48',
     ]
 
@@ -33,7 +33,7 @@ ext {
 
 dependencies {
     compileOnly project.deps.gocdPluginApi
-    implementation 'cd.go.plugin.base:gocd-plugin-base:2.0.2'
+    implementation 'cd.go.plugin.base:gocd-plugin-base:2.0.3'
 
     implementation project(':db')
     implementation project(':cli')
@@ -48,7 +48,7 @@ dependencies {
     testImplementation 'org.junit.jupiter:junit-jupiter-api'
     testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
-    testImplementation 'org.mockito:mockito-core:5.24.0'
+    testImplementation 'org.mockito:mockito-core:5.25.0'
     testImplementation 'org.skyscreamer:jsonassert:1.5.3'
 }
 

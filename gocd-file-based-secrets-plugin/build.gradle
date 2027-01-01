@@ -33,7 +33,7 @@ ext {
 
 dependencies {
     compileOnly project.deps.gocdPluginApi
-    implementation 'cd.go.plugin.base:gocd-plugin-base:2.0.3'
+    implementation 'cd.go.plugin.base:gocd-plugin-base:2.0.4'
 
     implementation project(':db')
     implementation project(':cli')
